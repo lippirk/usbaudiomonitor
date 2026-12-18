@@ -1,0 +1,26 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+
+# Android / IDE
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# OS
+.DS_Store
+
+# Factory workspace metadata
+SPEC.md
+TASKS.md
+tasks.json
